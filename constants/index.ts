@@ -1,30 +1,41 @@
 import { arrowUp, discord, insta, tutor1, tutor2, tutor3, tutor4, twitter, youtube } from "@/public";
 
 export const navItemss = [
+   
    {
       id: 1,
-      title: "events",
-      href: "/",
+      title: "Events",
+      href: "#events",
    },
    {
       id: 2,
-      title: "who we are",
-      href: "/",
+      title: "Who We Are",
+      href: "#who-we-are",
    },
    {
       id: 3,
-      title: "on demand",
-      href: "/",
+      title: "Guest Speakers",
+      href: "#guest-speakers",
    },
    {
       id: 4,
-      title: "what we do",
-      href: "/",
-   },
-   {
+      title: "Why Sponsor Us",
+      href: "#why-sponsor-us",
+    },
+    {
       id: 5,
-      title: "on demand",
-      href: "/",
+      title: "Our Team",
+      href: "#our-team",
+    },
+    {
+      id: 6,
+      title: "FAQs",
+      href: "#faqs",
+    },
+    {
+      id: 7,
+      title: "Get in Touch",
+      href: "#get-in-touch",
    },
 ];
 

@@ -7,7 +7,7 @@ import { motion } from "framer-motion";
 export default function WhySponsorUs() {
 	return (
 		<>
-			<div className="w-full h-screen bg-greenColor pt-20">
+			<div id="why-sponsor-us" className="w-full h-screen bg-greenColor pt-20">
 				<div className="w-full flex items-center justify-between gap-5 p-10 h-full">
 					<div className="w-1/2 flex flex-col justify-between gap-5 relative h-full">
 						<div className="flex flex-col">

@@ -11,8 +11,8 @@ export default function Menu() {
 
 	return (
 		<motion.div
-			initial={{ y: -430 }}
-			animate={hidden ? { y: -430 } : { y: -30 }}
+			initial={{ y: -510 }}
+			animate={hidden ? { y: -510 } : { y: -30 }}
 			transition={{ duration: 0.8, ease: "backInOut", type: "tween" }}
 			className="absolute -translate-x-1/2 left-[35%] z-[999]">
 			<div className="bg-[#b3eb16] p-10 w-[540px] rounded-[50px] -mb-24 z-[999]">
@@ -23,6 +23,8 @@ export default function Menu() {
 						<TextHover
 							titile1={item.title}
 							titile2={item.title}
+							href={item.href}
+							onNavigate={() => setHidden(true)}
 						/>
 						<span className="w-full border-b border-[#1c1c1c33]" />
 					</div>

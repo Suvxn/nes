@@ -10,7 +10,7 @@ import { AnimatedText } from "@/components";
 
 export default function TheTeam() {
 	return (
-		<section className="w-full bg-[#010101] py-24 text-white">
+		<section id="our-team" className="w-full bg-[#010101] py-24 text-white">
 			<div className="px-6 sm:px-10">
 				<AnimatedText
 					text="Our Team"

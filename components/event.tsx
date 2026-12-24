@@ -10,10 +10,11 @@ export default function Event({
 	const scale = useTransform(scrollYProgress, [0, 1], [0.8, 1]);
 	return (
 		<motion.div
+			id="events"
 			style={{ scale, rotate }}
-			className="w-full min-h-screen bg-eventBgColor sticky top-0 left-0">
-			<div className="w-full flex items-center justify-between gap-2 pt-60 px-10">
-				<span className="flex text-[200px] uppercase leading-none font-humaneMedium text-white">
+			className="sticky left-0 top-0 min-h-screen w-full bg-eventBgColor">
+			<div className="flex w-full flex-col items-start justify-between gap-5 px-4 pt-28 sm:flex-row sm:items-center sm:px-6 sm:pt-40 lg:px-10 lg:pt-60">
+				<span className="flex text-[clamp(7rem,24vw,12.5rem)] uppercase leading-none font-humaneMedium text-white">
 					{"events".split("").map((item: string, i: number) => (
 						<motion.p
 							initial={{ y: "100%" }}

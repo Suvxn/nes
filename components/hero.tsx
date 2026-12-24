@@ -10,6 +10,7 @@ export default function Hero({
 	const rotate = useTransform(scrollYProgress, [0, 1], [0, -5]);
 	return (
 		<motion.div
+			id="home"
 			style={{ scale, rotate }}
 			className="w-full h-screen bg-heroColor sticky top-0 left-0 pb-[10vh] overflow-hidden">
 		<motion.div

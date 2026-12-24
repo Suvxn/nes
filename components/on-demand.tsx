@@ -10,7 +10,7 @@ export default function OnDemand({
 	const rotate = useTransform(scrollYProgress, [0, 0.3], [-5, 0]);
 	return (
 		<>
-			<div className="w-full h-screen flex items-center justify-center">
+			<div id="nes-2027" className="w-full h-screen flex items-center justify-center">
 				<div className="w-full flex flex-col items-center justify-center gap-10 overflow-hidden">
 					<AnimatedText
 						className="leading-none text-white text-[200px]"

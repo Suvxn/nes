@@ -7,7 +7,7 @@ import { logo, nitRkl } from "@/public";
 
 export default function Footer2() {
 	return (
-		<div className="w-full min-h-screen bg-greenColor pt-20">
+		<div id="get-in-touch" className="w-full min-h-screen bg-greenColor pt-20">
 			<div className="w-full flex items-center justify-between gap-5 p-10 min-h-screen">
 				<div className="w-1/2 flex flex-col justify-between gap-5 relative h-full">
 					<div className="flex flex-col">

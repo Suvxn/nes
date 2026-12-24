@@ -18,6 +18,7 @@ export default function FAQs() {
 
 	return (
 		<motion.section
+			id="faqs"
 			ref={sectionRef}
 			style={{ scale, rotate }}
 			className="relative w-full overflow-hidden bg-[#071A17] px-6 py-28 text-[#F2EEE5] sm:px-10 lg:px-16 lg:py-36"

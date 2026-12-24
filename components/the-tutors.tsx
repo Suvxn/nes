@@ -15,6 +15,7 @@ export default function TheTutors({
 	const scale = useTransform(scrollYProgress, [0, 0.8], [0.8, 1]);
 	return (
 		<motion.div
+			id="guest-speakers"
 			style={{ scale, rotate }}
 			className="w-full min-h-screen bg-[#010101] sticky top-0 left-0">
 			<div className="w-full flex items-center justify-between gap-2 pt-60 px-10">

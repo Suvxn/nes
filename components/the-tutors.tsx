@@ -5,12 +5,14 @@ import { tutorsItems } from "@/constants";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { AnimatedText, Button, Sticky } from "@/components";
 import { motion, MotionValue, useTransform } from "framer-motion";
+import { useAuth } from "./auth-provider";
 
 export default function TheTutors({
 	scrollYProgress,
 }: {
 	scrollYProgress: MotionValue<number>;
 }) {
+	const { openRegister } = useAuth();
 	const rotate = useTransform(scrollYProgress, [0, 0.8], [8, 0]);
 	const scale = useTransform(scrollYProgress, [0, 0.8], [0.8, 1]);
 	return (
@@ -73,6 +75,8 @@ export default function TheTutors({
 											src={item.img}
 											alt={item.title}
 											fill
+											loading="lazy"
+											sizes="(max-width: 1024px) 100vw, (max-width: 1490px) 50vw, 33vw"
 											className="w-full h-full object-cover"
 										/>
 										<div className="absolute w-full h-full p-8">
@@ -156,7 +160,7 @@ export default function TheTutors({
 				</div>
 			</div>
 			<div className="w-full flex items-center justify-center py-10">
-				<Button title="REGISTER" className="px-7 py-3 text-lg" />
+				<Button title="REGISTER" className="px-7 py-3 text-lg" onClick={openRegister} />
 			</div>
 		</motion.div>
 	);

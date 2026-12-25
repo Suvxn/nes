@@ -15,21 +15,159 @@ html {
 	scroll-margin-top: 96px;
 }
 
+/* Keep landing page scrollbar hidden for Lenis smooth scroll */
 body::-webkit-scrollbar {
-	width: 0%;
+	width: 0px;
+	height: 0px;
+}
+
+/* Elegant thin NES scrollbar for Portal root page */
+html.portal-scroll,
+html.portal-scroll body {
+	scrollbar-width: thin;
+	scrollbar-color: rgba(214, 181, 109, 0.55) #071a17;
+	overscroll-behavior: contain;
+}
+
+html.portal-scroll::-webkit-scrollbar,
+html.portal-scroll body::-webkit-scrollbar {
+	width: 8px;
+	height: 8px;
+}
+
+html.portal-scroll::-webkit-scrollbar-track,
+html.portal-scroll body::-webkit-scrollbar-track {
+	background: #071a17;
+}
+
+html.portal-scroll::-webkit-scrollbar-thumb,
+html.portal-scroll body::-webkit-scrollbar-thumb {
+	background: linear-gradient(
+		180deg,
+		rgba(214, 181, 109, 0.65),
+		rgba(24, 166, 106, 0.55)
+	);
+	border-radius: 9999px;
+	border: 2px solid #071a17;
+}
+
+html.portal-scroll::-webkit-scrollbar-thumb:hover,
+html.portal-scroll body::-webkit-scrollbar-thumb:hover {
+	background: linear-gradient(180deg, #d6b56d, #18a66a);
+}
+
+/* Custom thin emerald-and-gold scrollbar for full-screen cards & tables */
+.nes-scrollbar {
+	scroll-behavior: smooth;
+	overscroll-behavior: contain;
+	-webkit-overflow-scrolling: touch;
+	scrollbar-width: thin;
+	scrollbar-color: rgba(214, 181, 109, 0.5) rgba(7, 26, 23, 0.35);
+}
+
+.nes-scrollbar::-webkit-scrollbar {
+	width: 7px;
+	height: 7px;
+}
+
+.nes-scrollbar::-webkit-scrollbar-track {
+	background: rgba(7, 26, 23, 0.35);
+	border-radius: 9999px;
+}
+
+.nes-scrollbar::-webkit-scrollbar-thumb {
+	background: linear-gradient(
+		180deg,
+		rgba(214, 181, 109, 0.55),
+		rgba(24, 166, 106, 0.45)
+	);
+	border-radius: 9999px;
+	border: 1px solid rgba(7, 26, 23, 0.6);
+	transition: background 0.2s ease;
+}
+
+.nes-scrollbar::-webkit-scrollbar-thumb:hover {
+	background: linear-gradient(180deg, #d6b56d, #18a66a);
+}
+
+.nes-scrollbar::-webkit-scrollbar-corner {
+	background: transparent;
+}
+
+/* Horizontal table scrollbar variant */
+.nes-scrollbar-x {
+	scroll-behavior: smooth;
+	overscroll-behavior-x: contain;
+	-webkit-overflow-scrolling: touch;
+	scrollbar-width: thin;
+	scrollbar-color: rgba(214, 181, 109, 0.5) rgba(7, 26, 23, 0.45);
+}
+
+.nes-scrollbar-x::-webkit-scrollbar {
+	height: 7px;
+	width: 7px;
+}
+
+.nes-scrollbar-x::-webkit-scrollbar-track {
+	background: rgba(7, 26, 23, 0.45);
+	border-radius: 9999px;
+	margin: 0 12px;
+}
+
+.nes-scrollbar-x::-webkit-scrollbar-thumb {
+	background: linear-gradient(
+		90deg,
+		rgba(24, 166, 106, 0.55),
+		rgba(214, 181, 109, 0.7)
+	);
+	border-radius: 9999px;
+	border: 1px solid rgba(7, 26, 23, 0.5);
+}
+
+.nes-scrollbar-x::-webkit-scrollbar-thumb:hover {
+	background: linear-gradient(90deg, #18a66a, #d6b56d);
+}
+
+@keyframes nes-spin-slow {
+	from {
+		transform: rotate(0deg);
+	}
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+.nes-spin-6s {
+	animation: nes-spin-slow 6s linear infinite;
+	will-change: transform;
+}
+
+.nes-spin-12s {
+	animation: nes-spin-slow 12s linear infinite;
+	will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.nes-spin-6s,
+	.nes-spin-12s {
+		animation: none;
+	}
 }
 
 @font-face {
 	src: url("../fonts/63bf3e1c32ea7b11e01bdf94_HelveticaNeue-Light.otf");
 	font-family: "helveticaNeue";
+	font-display: swap;
 }
 
 @font-face {
 	src: url("../fonts/63bf3e1c32ea7b80ef1bdf9f_bodoni-seventytwo-itc-book-italic.ttf");
 	font-family: "bodoniseventytwo";
+	font-display: swap;
 }
 
 @font-face {
 	src: url("../fonts/63bf3e1c32ea7bb19e1bdfad_Humane-Medium.otf");
 	font-family: "humaneMedium";
+	font-display: swap;
 }

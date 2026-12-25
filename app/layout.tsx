@@ -1,5 +1,8 @@
 
 import Navbar from "../components/navbar";
+import { AuthProvider } from "../components/auth-provider";
+import ModalsHost from "../components/modals-host";
+import AnalyticsTracker from "../components/analytics-tracker";
 import "../styles/globals.css";
 import type { Metadata } from "next";
 
@@ -35,8 +38,12 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="bg-nes-dark text-nes-ivory antialiased">
-        <Navbar />
-        {children}
+        <AuthProvider>
+          <Navbar />
+          {children}
+          <ModalsHost />
+        </AuthProvider>
+        <AnalyticsTracker />
       </body>
     </html>
   );

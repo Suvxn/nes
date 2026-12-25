@@ -53,6 +53,8 @@ export default function TheTeam() {
 									src={member.img}
 									alt={member.title}
 									fill
+									loading="lazy"
+									sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1490px) 33vw, 25vw"
 									className="object-cover"
 								/>
 								<div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent" />

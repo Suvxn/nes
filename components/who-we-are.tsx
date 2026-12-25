@@ -5,8 +5,10 @@ import { useRef } from "react";
 import { AnimatedText } from "@/components";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { emoji1, emoji2, emoji3, flowCurveText, whoweareline } from "@/public";
+import { useAuth } from "./auth-provider";
 
 export default function WhoWeAre() {
+	const { openRegister } = useAuth();
 	const container1Ref = useRef(null);
 	const container2Ref = useRef(null);
 
@@ -75,28 +77,27 @@ export default function WhoWeAre() {
 								height={300}
 							/>
 						</motion.div>
-						<div className="absolute bottom-2 -right-6">
-							<div className="relative">
-								<motion.img
-									animate={{
-										rotate: [0, 360],
-										transition: {
-											duration: 6,
-											ease: "linear",
-											repeat: Infinity,
-										},
-									}}
+						<button
+							type="button"
+							onClick={openRegister}
+							aria-label="Register for NES 2027"
+							className="absolute bottom-2 -right-6 z-30 pointer-events-auto cursor-pointer border-0 bg-transparent p-0 transition-transform hover:scale-105 active:scale-95">
+							<div className="relative pointer-events-none">
+								{/* eslint-disable-next-line @next/next/no-img-element */}
+								<img
 									src="/circlerotation.svg"
 									alt="Rotating green register badge"
 									width={1430}
 									height={1100}
-									className="block h-auto w-[350px]"
+									loading="lazy"
+									decoding="async"
+									className="nes-spin-6s block h-auto w-[350px]"
 								/>
-								<span className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap text-[50px] uppercase leading-tight font-humaneMedium text-black tracking-wide">
+								<span className="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap text-[50px] uppercase leading-tight font-humaneMedium text-black tracking-wide">
 									Register
 								</span>
 							</div>
-						</div>
+						</button>
 
 							</div>
 						</div>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <rect width="320" height="320" rx="20" fill="#F2EEE5" />
+  <rect x="16" y="16" width="288" height="288" rx="14" fill="none" stroke="#071A17" stroke-width="3" stroke-dasharray="10 8" />
+  <!-- Top-left finder -->
+  <rect x="38" y="38" width="66" height="66" rx="8" fill="#071A17" />
+  <rect x="49" y="49" width="44" height="44" rx="4" fill="#F2EEE5" />
+  <rect x="59" y="59" width="24" height="24" rx="3" fill="#0D3027" />
+  <!-- Top-right finder -->
+  <rect x="216" y="38" width="66" height="66" rx="8" fill="#071A17" />
+  <rect x="227" y="49" width="44" height="44" rx="4" fill="#F2EEE5" />
+  <rect x="237" y="59" width="24" height="24" rx="3" fill="#0D3027" />
+  <!-- Bottom-left finder -->
+  <rect x="38" y="216" width="66" height="66" rx="8" fill="#071A17" />
+  <rect x="49" y="227" width="44" height="44" rx="4" fill="#F2EEE5" />
+  <rect x="59" y="237" width="24" height="24" rx="3" fill="#0D3027" />
+  <!-- Center badge -->
+  <rect x="108" y="122" width="104" height="76" rx="12" fill="#0D3027" />
+  <text x="160" y="153" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#D6B56D">NES 2027</text>
+  <text x="160" y="173" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#F2EEE5">REPLACE QR</text>
+  <text x="160" y="187" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#A6B6AD">SET IN .ENV / PUBLIC</text>
+  <!-- Decorative modules -->
+  <g fill="#071A17" opacity="0.85">
+    <rect x="122" y="44" width="12" height="12" rx="2" />
+    <rect x="142" y="44" width="12" height="12" rx="2" />
+    <rect x="172" y="44" width="12" height="12" rx="2" />
+    <rect x="192" y="44" width="12" height="12" rx="2" />
+    <rect x="132" y="66" width="12" height="12" rx="2" />
+    <rect x="158" y="66" width="12" height="12" rx="2" />
+    <rect x="182" y="66" width="12" height="12" rx="2" />
+    <rect x="122" y="90" width="12" height="12" rx="2" />
+    <rect x="148" y="90" width="12" height="12" rx="2" />
+    <rect x="186" y="90" width="12" height="12" rx="2" />
+    <rect x="44" y="128" width="12" height="12" rx="2" />
+    <rect x="66" y="128" width="12" height="12" rx="2" />
+    <rect x="44" y="152" width="12" height="12" rx="2" />
+    <rect x="78" y="152" width="12" height="12" rx="2" />
+    <rect x="54" y="178" width="12" height="12" rx="2" />
+    <rect x="82" y="182" width="12" height="12" rx="2" />
+    <rect x="232" y="128" width="12" height="12" rx="2" />
+    <rect x="260" y="128" width="12" height="12" rx="2" />
+    <rect x="242" y="156" width="12" height="12" rx="2" />
+    <rect x="266" y="162" width="12" height="12" rx="2" />
+    <rect x="228" y="186" width="12" height="12" rx="2" />
+    <rect x="256" y="186" width="12" height="12" rx="2" />
+    <rect x="126" y="220" width="12" height="12" rx="2" />
+    <rect x="152" y="220" width="12" height="12" rx="2" />
+    <rect x="180" y="220" width="12" height="12" rx="2" />
+    <rect x="222" y="220" width="12" height="12" rx="2" />
+    <rect x="252" y="220" width="12" height="12" rx="2" />
+    <rect x="136" y="246" width="12" height="12" rx="2" />
+    <rect x="166" y="246" width="12" height="12" rx="2" />
+    <rect x="198" y="246" width="12" height="12" rx="2" />
+    <rect x="238" y="246" width="12" height="12" rx="2" />
+    <rect x="264" y="246" width="12" height="12" rx="2" />
+    <rect x="126" y="268" width="12" height="12" rx="2" />
+    <rect x="160" y="268" width="12" height="12" rx="2" />
+    <rect x="186" y="268" width="12" height="12" rx="2" />
+    <rect x="220" y="268" width="12" height="12" rx="2" />
+    <rect x="254" y="268" width="12" height="12" rx="2" />
+  </g>
+</svg>

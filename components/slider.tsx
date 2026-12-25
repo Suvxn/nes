@@ -45,8 +45,8 @@ export default function Slider() {
 									whileInView={{ opacity: 1, y: 0 }}
 									viewport={{ once: true, amount: 0.25 }}
 									transition={{
-										duration: 0.7,
-										delay: index * 0.18,
+										duration: 0.55,
+										delay: Math.min(index, 3) * 0.06,
 										ease: [0.22, 1, 0.36, 1],
 									}}
 									className="swiper-slide relative h-[800px] cursor-pointer overflow-hidden">
@@ -55,6 +55,8 @@ export default function Slider() {
 										alt={item.title1}
 										width={1000}
 										height={1000}
+										loading="lazy"
+										sizes="(max-width: 1024px) 100vw, (max-width: 1490px) 50vw, 33vw"
 										className="w-full h-full object-cover"
 									/>
 									<div className="absolute top-0 w-full h-full p-8">

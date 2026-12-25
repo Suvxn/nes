@@ -21,12 +21,38 @@ export default function App() {
   const container1 = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
-      const lenis = new Lenis();
+      const lenis = new Lenis({
+        lerp: 0.08,
+        smoothWheel: true,
+      });
+
+      let rafId = 0;
       function raf(time: number) {
         lenis.raf(time);
-        requestAnimationFrame(raf);
+        rafId = requestAnimationFrame(raf);
       }
-      requestAnimationFrame(raf);
+      rafId = requestAnimationFrame(raf);
+
+      const syncModalState = () => {
+        if (document.documentElement.dataset.nesModalOpen === "true") {
+          lenis.stop();
+        } else {
+          lenis.start();
+        }
+      };
+
+      const observer = new MutationObserver(syncModalState);
+      observer.observe(document.documentElement, {
+        attributes: true,
+        attributeFilter: ["data-nes-modal-open"],
+      });
+      syncModalState();
+
+      return () => {
+        observer.disconnect();
+        cancelAnimationFrame(rafId);
+        lenis.destroy();
+      };
     },[]);
     const { scrollYProgress } = useScroll({
       target: container,
